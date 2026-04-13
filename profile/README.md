@@ -27,7 +27,7 @@ Each plugin contains agents, skills, and documentation. After installation and s
 ## Websites
 
 - [korfix.ru](https://korfix.ru) — product
-- [docs.korfix.ru](https://docs.korfix.ru) — documentation
+- [docs.korfix.info](https://docs.korfix.info) — documentation
 - [panel.korfix.ru](https://panel.korfix.ru) — live instance
 
 ## Contact
@@ -63,7 +63,7 @@ Korfix — платформа ERP с нативной интеграцией AI-
 ### Сайты
 
 - [korfix.ru](https://korfix.ru) — продукт
-- [docs.korfix.ru](https://docs.korfix.ru) — документация
+- [docs.korfix.info](https://docs.korfix.info) — документация
 - [panel.korfix.ru](https://panel.korfix.ru) — рабочий инстанс
 
 ### Контакт
