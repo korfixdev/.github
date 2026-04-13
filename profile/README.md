@@ -12,17 +12,21 @@ Korfix is an ERP platform with native AI-agent integration — miniapps, automat
 
 ## Quick start
 
-**For miniapp developers:**
-```
-/plugin add github:korfixdev/devkit
-```
+In Claude Code, type `/plugin` → **Add marketplace** → paste `github:korfixdev/marketplace`. Then install the plugin you need:
 
-**For business users (query data, build reports, create records):**
+- **For miniapp developers:** `korfix-devkit`
+- **For business users** (queries, reports, records): `korfix-assistant`
+
+Or via commands (older Claude Code versions):
 ```
-/plugin add github:korfixdev/assistant
+/plugin marketplace add github:korfixdev/marketplace
+/plugin install korfix-devkit@korfixdev      # for development
+/plugin install korfix-assistant@korfixdev   # for business queries
 ```
 
 Each plugin contains agents, skills, and documentation. After installation and setting up `KORFIX_TOKEN`, Claude Code can work with the platform autonomously.
+
+For other AI clients (Codex, Cursor, Claude Desktop) — connect the MCP directly without a plugin.
 
 ## Websites
 
@@ -50,15 +54,19 @@ Korfix — платформа ERP с нативной интеграцией AI-
 
 ### Быстрый старт
 
-**Разработчикам миниапов:**
+В Claude Code набери `/plugin` → **Add marketplace** → вставь `github:korfixdev/marketplace`. Потом установи нужный плагин:
+
+- **Разработчикам миниапов:** `korfix-devkit`
+- **Бизнес-пользователям** (запросы, отчёты, записи): `korfix-assistant`
+
+Или командой (старые версии Claude Code):
 ```
-/plugin add github:korfixdev/devkit
+/plugin marketplace add github:korfixdev/marketplace
+/plugin install korfix-devkit@korfixdev
+/plugin install korfix-assistant@korfixdev
 ```
 
-**Бизнес-пользователям (запросы данных, отчёты, создание записей):**
-```
-/plugin add github:korfixdev/assistant
-```
+Для других AI-клиентов (Codex, Cursor, Claude Desktop) — подключай MCP напрямую без плагина.
 
 ### Сайты
 
