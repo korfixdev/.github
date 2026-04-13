@@ -1,30 +1,71 @@
 # Korfix
 
-AI-based ERP platform for small and medium business.
+**AI-based ERP platform for small and medium business.**
 
-Korfix — платформа управления бизнесом с нативной интеграцией AI-агентов: миниапы, автоматизации, отчёты создаются в диалоге с ассистентом, а не руками.
+Korfix is an ERP platform with native AI-agent integration — miniapps, automations, and reports are created through dialogue with an assistant rather than by hand.
 
-## Публичные репозитории
+## Public repositories
 
-- 📘 **[docs](https://github.com/korfixdev/docs)** — документация платформы
-- 🔌 **[devkit](https://github.com/korfixdev/devkit)** — Claude Code plugin для разработки миниапов
+- 📘 **[docs](https://github.com/korfixdev/docs)** — platform documentation
+- 🔌 **[devkit](https://github.com/korfixdev/devkit)** — Claude Code plugin for miniapp development
+- 🤖 **[assistant](https://github.com/korfixdev/assistant)** — Claude Code plugin for business data queries via MCP
 
-## Быстрый старт для разработчиков миниапов
+## Quick start
 
+**For miniapp developers:**
 ```
 /plugin add github:korfixdev/devkit
 ```
 
-Плагин даёт AI-агента, который самостоятельно пишет, валидирует и деплоит миниапы на основе текстового описания задачи.
+**For business users (query data, build reports, create records):**
+```
+/plugin add github:korfixdev/assistant
+```
 
-Подробнее — [README devkit](https://github.com/korfixdev/devkit).
+Each plugin contains agents, skills, and documentation. After installation and setting up `KORFIX_TOKEN`, Claude Code can work with the platform autonomously.
 
-## Сайты
+## Websites
+
+- [korfix.ru](https://korfix.ru) — product
+- [docs.korfix.ru](https://docs.korfix.ru) — documentation
+- [panel.korfix.ru](https://panel.korfix.ru) — live instance
+
+## Contact
+
+info@korfix.ru
+
+---
+
+## Korfix — на русском
+
+**AI-платформа управления бизнесом для малого и среднего бизнеса.**
+
+Korfix — платформа ERP с нативной интеграцией AI-агентов: миниапы, автоматизации и отчёты создаются в диалоге с ассистентом, а не руками.
+
+### Публичные репозитории
+
+- 📘 **[docs](https://github.com/korfixdev/docs)** — документация платформы
+- 🔌 **[devkit](https://github.com/korfixdev/devkit)** — Claude Code plugin для разработки миниапов
+- 🤖 **[assistant](https://github.com/korfixdev/assistant)** — Claude Code plugin для бизнес-запросов через MCP
+
+### Быстрый старт
+
+**Разработчикам миниапов:**
+```
+/plugin add github:korfixdev/devkit
+```
+
+**Бизнес-пользователям (запросы данных, отчёты, создание записей):**
+```
+/plugin add github:korfixdev/assistant
+```
+
+### Сайты
 
 - [korfix.ru](https://korfix.ru) — продукт
 - [docs.korfix.ru](https://docs.korfix.ru) — документация
 - [panel.korfix.ru](https://panel.korfix.ru) — рабочий инстанс
 
-## Контакт
+### Контакт
 
 info@korfix.ru
