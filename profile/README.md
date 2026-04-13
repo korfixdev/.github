@@ -26,6 +26,8 @@ Or via commands (older Claude Code versions):
 
 Each plugin contains agents, skills, and documentation. After installation and setting up `KORFIX_TOKEN`, Claude Code can work with the platform autonomously.
 
+> After install, run `/reload-plugins` (or restart Claude Code) to activate plugins in the current session.
+
 For other AI clients (Codex, Cursor, Claude Desktop) — connect the MCP directly without a plugin.
 
 ## Websites
@@ -65,6 +67,8 @@ Korfix — платформа ERP с нативной интеграцией AI-
 /plugin install korfix-devkit@korfixdev
 /plugin install korfix-assistant@korfixdev
 ```
+
+> После установки — выполни `/reload-plugins` (или перезапусти Claude Code), чтобы плагины активировались в текущей сессии.
 
 Для других AI-клиентов (Codex, Cursor, Claude Desktop) — подключай MCP напрямую без плагина.
 
