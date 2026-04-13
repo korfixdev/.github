@@ -12,14 +12,14 @@ Korfix is an ERP platform with native AI-agent integration — miniapps, automat
 
 ## Quick start
 
-In Claude Code, type `/plugin` → **Add marketplace** → paste `github:korfixdev/marketplace`. Then install the plugin you need:
+In Claude Code, type `/plugin` → **Add marketplace** → paste `korfixdev/marketplace`. Then install the plugin you need:
 
 - **For miniapp developers:** `korfix-devkit`
 - **For business users** (queries, reports, records): `korfix-assistant`
 
 Or via commands (older Claude Code versions):
 ```
-/plugin marketplace add github:korfixdev/marketplace
+/plugin marketplace add korfixdev/marketplace
 /plugin install korfix-devkit@korfixdev      # for development
 /plugin install korfix-assistant@korfixdev   # for business queries
 ```
@@ -54,14 +54,14 @@ Korfix — платформа ERP с нативной интеграцией AI-
 
 ### Быстрый старт
 
-В Claude Code набери `/plugin` → **Add marketplace** → вставь `github:korfixdev/marketplace`. Потом установи нужный плагин:
+В Claude Code набери `/plugin` → **Add marketplace** → вставь `korfixdev/marketplace`. Потом установи нужный плагин:
 
 - **Разработчикам миниапов:** `korfix-devkit`
 - **Бизнес-пользователям** (запросы, отчёты, записи): `korfix-assistant`
 
 Или командой (старые версии Claude Code):
 ```
-/plugin marketplace add github:korfixdev/marketplace
+/plugin marketplace add korfixdev/marketplace
 /plugin install korfix-devkit@korfixdev
 /plugin install korfix-assistant@korfixdev
 ```
